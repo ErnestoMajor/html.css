@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="formStyle.css">
+</head>
+<body>
+ <form action="cadastro.php" method="post">
+  <h1>Formulario(Administração)</h1><br>
+  <br>
+  <label for="foto">Adicione sua foto</label>
+  <input type="file" name="ifoto" id="ift">
+
+  <p>
+    <label for="nome">Name:</label>
+    <input class="inpu" type="text"><br>
+    <br>
+    <label for="father">Father's name:</label>
+    <input class="inpu" type="text"><br>
+    <br>
+    <label for="mother">Mother's name:</label>
+    <input class="inpu" type="text"><br>
+    <br>
+    
+    <fieldset>
+      <legend>Sexo</legend>
+      <label for="mascu">Masculino</label>
+      <input type="radio" name="sexo" id="mascu" checked value="M"><br>
+      <label for="mascu">Feminino</label>
+      <input type="radio" name="sexo" id="femin" checked value="F">
+
+    </fieldset><br>
+    <br>
+    <fieldset>
+      <legend>---Estado Civil---</legend>
+      <label for="soltei">Solteiro</label>
+      <input type="radio" name="estadocivil" id="isoltei" checked value="S"><br>
+      <label for="mascu">Casado</label>
+      <input type="radio" name="estadocivil" id="icasad" checked value="C">
+    </fieldset>
+    <input class="button" type="button" value="Submit">
+    <input class="clean" type="button" value="Clean">
+  
+
+
+
+  </p>
+ </form>
+</body>
+</html>
